@@ -693,6 +693,13 @@
           </article>
         </div>
 
+        <article class="card" style="margin-top: 14px;">
+          <h3>Ubuntu one-command install</h3>
+          <p class="meta">Lowest-friction Linux path. Fetches the signed <code>dinero-core</code> .deb (below), verifies its SHA256 against the digest GitHub publishes for the asset, installs via <code>apt</code>, enables <code>dinero.service</code>, opens P2P port <code>20999/tcp</code> on <code>ufw</code> when active, then waits for first peer connection. Ubuntu 24.04+ amd64, ~90 seconds end-to-end. Read it before piping to <code>sudo</code> — source linked below.</p>
+          <div class="filename">curl -fsSL https://dinerolabs.org/install.sh | sudo bash</div>
+          <a class="button" href="https://github.com/DineroLabs/dinerolabs.org/blob/main/install.sh">View source</a>
+        </article>
+
         <div class="two-col" style="margin-top: 14px;">
           <article class="card">
             <h3>Linux <code>dinero-core</code> .deb</h3>
